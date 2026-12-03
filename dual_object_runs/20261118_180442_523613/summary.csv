@@ -1,0 +1,13 @@
+script,condition,metric,samples,mean,std,min,max
+dual_object_experiment,baseline,dp_db,40,-0.064,0.01997498435543818,-0.11,0.01
+dual_object_experiment,object1,dp_db,40,0.05825,0.031771646164465574,-0.05,0.11
+dual_object_experiment,object2,dp_db,40,0.08775000000000001,0.019810035335657533,0.03,0.12
+dual_object_experiment,baseline,dphi_deg,40,-0.095,0.2190319611380951,-0.6,0.4
+dual_object_experiment,object1,dphi_deg,40,-1.6925000000000001,0.2493867478435853,-2.5,-0.9
+dual_object_experiment,object2,dphi_deg,40,0.8875000000000001,0.1777463079785344,0.6,1.2
+dual_object_experiment,baseline,dsnr_db,40,0.0025,0.005361902647381804,-0.01,0.01
+dual_object_experiment,object1,dsnr_db,40,0.00025,0.0052380817099392405,-0.01,0.01
+dual_object_experiment,object2,dsnr_db,40,0.001,0.0037416573867739417,-0.01,0.01
+dual_object_experiment,baseline,reflection_pct,40,0.4835,0.03567562192870644,0.43,0.6
+dual_object_experiment,object1,reflection_pct,40,0.5630000000000001,0.0667158152164837,0.45,0.73
+dual_object_experiment,object2,reflection_pct,40,0.50975,0.03882573244640725,0.46,0.6

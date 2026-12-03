@@ -1,0 +1,24 @@
+{
+  "started_utc": "2026-12-03T13:50:48.408083+00:00",
+  "seconds_per_condition": 20,
+  "settle_seconds": 2,
+  "conditions": [
+    "baseline",
+    "object1",
+    "object2"
+  ],
+  "notes": "",
+  "python": "/usr/bin/python3",
+  "script": "/home/zidane.karim/School/ece491/dual_object_experiment.py",
+  "shared_empty_calibration": true,
+  "trial": {
+    "script": "/home/zidane.karim/School/ece491/dual_object_experiment.py",
+    "counts": {
+      "baseline": 40,
+      "object1": 40,
+      "object2": 40
+    },
+    "returncode": 0
+  },
+  "error": null
+}
